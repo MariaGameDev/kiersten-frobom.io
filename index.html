@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirsten Frobom - PhD Applicant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Kirsten Frobom</h1>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="health-policy.html" class="nav-link">Health & Policy</a></li>
+                <li><a href="museums.html" class="nav-link">Museums</a></li>
+                <li><a href="research.html" class="nav-link">Research</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="images/placeholder.jpg" alt="Kirsten Frobom" class="profile-photo">
+                </div>
+                <div class="hero-text">
+                    <h2>Welcome to My Academic Portfolio</h2>
+                    <p class="hero-subtitle">PhD Applicant in Public Health & Museum Studies</p>
+                    <p class="hero-description">
+                        I am passionate about exploring the intersection of public health policy, 
+                        museum education, and community engagement. My research focuses on how 
+                        cultural institutions can serve as platforms for health education and 
+                        social change.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="about.html" class="btn btn-primary">Learn More About Me</a>
+                        <a href="research.html" class="btn btn-secondary">View My Research</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <div class="container">
+                <h3>Research Highlights</h3>
+                <div class="highlight-grid">
+                    <div class="highlight-card">
+                        <h4>Health Policy Analysis</h4>
+                        <p>Examining the impact of policy changes on community health outcomes and accessibility.</p>
+                        <a href="health-policy.html" class="card-link">Read More →</a>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>Museum Education</h4>
+                        <p>Exploring innovative approaches to health education through museum programming.</p>
+                        <a href="museums.html" class="card-link">Read More →</a>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>Community Engagement</h4>
+                        <p>Developing participatory research methods that center community voices in health initiatives.</p>
+                        <a href="research.html" class="card-link">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <h3>Get In Touch</h3>
+                <p>I'm always interested in discussing research opportunities, collaborations, and academic partnerships.</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kirsten Frobom</h4>
+                    <p>PhD Applicant in Public Health & Museum Studies</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="research.html">Research</a></li>
+                        <li><a href="health-policy.html">Health Policy</a></li>
+                        <li><a href="museums.html">Museums</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Publications</h4>
+                    <ul>
+                        <li><a href="#" class="pdf-link">Health Policy Analysis (2024)</a></li>
+                        <li><a href="#" class="pdf-link">Museum Education Methods (2023)</a></li>
+                        <li><a href="#" class="pdf-link">Community Engagement Study (2023)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kirsten Frobom. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Password Protection Modal -->
+    <div id="passwordModal" class="modal">
+        <div class="modal-content">
+            <h3>Access Required</h3>
+            <p>Please enter the password to view this content:</p>
+            <input type="password" id="passwordInput" placeholder="Enter password">
+            <div class="modal-buttons">
+                <button id="submitPassword" class="btn btn-primary">Submit</button>
+                <button id="cancelPassword" class="btn btn-secondary">Cancel</button>
+            </div>
+            <p class="password-hint">Hint: demo123</p>
+        </div>
+    </div>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
